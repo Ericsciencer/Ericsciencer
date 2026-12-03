@@ -103,7 +103,7 @@ Transformer架构：Transformer(2017), BERT(2019), ViT(2020), MAE(2021), CLIP(20
           - [VAE论文复现](https://github.com/Ericsciencer/VAE)
           - [GAN论文复现](https://github.com/Ericsciencer/GAN)
           - [CVAE论文复现](https://github.com/Ericsciencer/CVAE)
-          - [MSE论文复现](https://github.com/Ericsciencer/MAE)
+          - [MAE论文复现](https://github.com/Ericsciencer/MAE)
 
 - 自然语言处理
      - 机器翻译
