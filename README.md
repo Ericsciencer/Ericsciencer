@@ -74,6 +74,8 @@ Transformer架构：Transformer(2017), BERT(2019), ViT(2020), CLIP(2021), SigLIP
 
 生成模型：VAE(2013), GAN(2014), CVAE(2015)
 
+具身智能：ACT(2023)
+
 - 计算机视觉
      - 图像分类
           - [LeNet论文复现](https://github.com/Ericsciencer/LeNet)
@@ -112,6 +114,9 @@ Transformer架构：Transformer(2017), BERT(2019), ViT(2020), CLIP(2021), SigLIP
      - 图文对齐
           - [CLIP论文复现](https://github.com/Ericsciencer/CLIP)
           - [SigLIP论文复现](https://github.com/Ericsciencer/SigLIP)
+      
+     - 具身智能
+          - [ACT论文复现](https://github.com/Ericsciencer/ACT)
 
 ## 📊 Github stats | 数据
 ![GitHub Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ericsciencer&theme=radical)
