@@ -70,7 +70,7 @@ Here are some ideas to get you started:
 
 机器学习方法：迁移学习
 
-Transformer架构：Transformer(2017), BERT(2019), ViT(2020), CLIP(2021), SigLIP(2023)
+Transformer架构：Transformer(2017), BERT(2019), ViT(2020), MAE(2021), CLIP(2021), SigLIP(2023)
 
 生成模型：VAE(2013), GAN(2014), CVAE(2015)
 
@@ -103,6 +103,7 @@ Transformer架构：Transformer(2017), BERT(2019), ViT(2020), CLIP(2021), SigLIP
           - [VAE论文复现](https://github.com/Ericsciencer/VAE)
           - [GAN论文复现](https://github.com/Ericsciencer/GAN)
           - [CVAE论文复现](https://github.com/Ericsciencer/CVAE)
+          - [MSE论文复现](https://github.com/Ericsciencer/MAE)
 
 - 自然语言处理
      - 机器翻译
