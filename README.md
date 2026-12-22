@@ -66,7 +66,7 @@ Here are some ideas to get you started:
 
 轻量化技术：MobileNet(2017), SENet(2017), ShuffleNet(2017), MobileNetV2(2018), MobileNetV3(2019)
 
-目标检测：R-CNN(2014), Fast R-CNN(2015), Faster R-CNN(2015)
+目标检测：R-CNN(2014), Fast R-CNN(2015), Faster R-CNN(2015), DETR(2020)
 
 机器学习方法：迁移学习
 
@@ -98,6 +98,7 @@ Transformer架构：Transformer(2017), BERT(2019), ViT(2020), MAE(2021), CLIP(20
           - [R-CNN论文复现](https://github.com/Ericsciencer/R-CNN)
           - [Fast R-CNN论文复现](https://github.com/Ericsciencer/Fast_R-CNN)
           - [Faster R-CNN论文复现](https://github.com/Ericsciencer/Faster_R-CNN)
+          - [DETR论文复现](https://github.com/Ericsciencer/DETR)
       
      - 生成模型
           - [VAE论文复现](https://github.com/Ericsciencer/VAE)
